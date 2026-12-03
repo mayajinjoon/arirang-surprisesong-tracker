@@ -9,13 +9,13 @@
     "fanMade": true
   },
   "dataset": {
-    "asOf": "2026-11-22",
-    "completedThrough": "2026-11-22",
-    "completedThroughLabel": "Kaohsiung D3",
+    "asOf": "2026-12-03",
+    "completedThrough": "2026-12-03",
+    "completedThroughLabel": "Bangkok D1",
     "totalShows": 88,
-    "completedShows": 65,
-    "upcomingShows": 23,
-    "confidenceNote": "Official BIGHIT MUSIC/HYBE/Weverse sources govern calendar data. Surprise songs generally use independent corroboration; Kaohsiung D2 is recorded from a direct viewer eyewitness confirmation pending independent publication."
+    "completedShows": 66,
+    "upcomingShows": 22,
+    "confidenceNote": "Official BIGHIT MUSIC/HYBE/Weverse sources govern calendar data. Surprise songs generally use independent corroboration; Kaohsiung D2 is recorded from a direct viewer eyewitness confirmation pending independent publication. Bangkok D1 is recorded from direct confirmation by the tracker maintainer pending independent corroboration."
   },
   "rules": {
     "chronology": "Sort shows by ISO date ascending; performanceOrder breaks ties only within a show.",
@@ -448,6 +448,15 @@
       "type": "eyewitness-discussion",
       "authority": "secondary",
       "accessedAt": "2026-11-22"
+    },
+    {
+      "id": "bangkok-d1-direct-confirmation",
+      "title": "Bangkok D1 surprise songs — direct confirmation",
+      "publisher": "Tracker maintainer (direct confirmation)",
+      "url": "",
+      "type": "eyewitness-report",
+      "authority": "primary-eyewitness",
+      "accessedAt": "2026-12-03"
     }
   ],
   "shows": [
@@ -3336,7 +3345,7 @@
     {
       "id": "2026-12-03-bangkok-d1",
       "date": "2026-12-03",
-      "status": "upcoming",
+      "status": "completed",
       "leg": "asia-australia",
       "country": {
         "code": "TH",
@@ -3351,7 +3360,22 @@
         "longitude": 100.6222,
         "precision": "venue-approximate"
       },
-      "surpriseSongs": [],
+      "surpriseSongs": [
+        {
+          "title": "Outro: Love Is Not Over",
+          "performanceOrder": 1,
+          "sourceIds": [
+            "bangkok-d1-direct-confirmation"
+          ]
+        },
+        {
+          "title": "Boyz With Fun",
+          "performanceOrder": 2,
+          "sourceIds": [
+            "bangkok-d1-direct-confirmation"
+          ]
+        }
+      ],
       "specialPerformances": [],
       "scheduleSourceIds": [
         "weverse-asia-australia",
