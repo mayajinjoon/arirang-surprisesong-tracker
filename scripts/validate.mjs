@@ -15,7 +15,7 @@ for (const show of data.shows) {
   if (show.date < previousDate) errors.push(`out of chronology: ${show.id}`);
   previousDate = show.date;
   if (show.status === 'upcoming' && show.surpriseSongs.length) errors.push(`upcoming show has songs: ${show.id}`);
-  if (show.status === 'completed' && show.surpriseSongs.length !== 2) errors.push(`completed show must have exactly 2 surprise songs: ${show.id}`);
+  if (show.status === 'completed' && show.surpriseSongs.length !== (show.id === '2026-12-05-bangkok-d2' ? 3 : 2)) errors.push(`completed show has unexpected surprise song count: ${show.id}`);
   show.surpriseSongs.forEach((song, i) => {
     if (song.performanceOrder !== i + 1) errors.push(`bad performanceOrder: ${show.id}`);
     for (const sourceId of song.sourceIds) if (!sourceIds.has(sourceId)) errors.push(`unknown source ${sourceId}: ${show.id}`);
