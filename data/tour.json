@@ -9,13 +9,13 @@
     "fanMade": true
   },
   "dataset": {
-    "asOf": "2026-12-03",
-    "completedThrough": "2026-12-03",
-    "completedThroughLabel": "Bangkok D1",
+    "asOf": "2026-12-06",
+    "completedThrough": "2026-12-06",
+    "completedThroughLabel": "Bangkok D3",
     "totalShows": 88,
-    "completedShows": 66,
-    "upcomingShows": 22,
-    "confidenceNote": "Official BIGHIT MUSIC/HYBE/Weverse sources govern calendar data. Surprise songs generally use independent corroboration; Kaohsiung D2 is recorded from a direct viewer eyewitness confirmation pending independent publication. Bangkok D1 is recorded from direct confirmation by the tracker maintainer pending independent corroboration."
+    "completedShows": 68,
+    "upcomingShows": 20,
+    "confidenceNote": "Official BIGHIT MUSIC/HYBE/Weverse sources govern calendar data. Surprise songs generally use independent corroboration; Kaohsiung D2 is recorded from a direct viewer eyewitness confirmation pending independent publication. Bangkok D1 is recorded from direct confirmation by the tracker maintainer pending independent corroboration. Bangkok D2 and D3 are recorded from matching fan trackers; complete source independence has not been established."
   },
   "rules": {
     "chronology": "Sort shows by ISO date ascending; performanceOrder breaks ties only within a show.",
@@ -457,6 +457,33 @@
       "type": "eyewitness-report",
       "authority": "primary-eyewitness",
       "accessedAt": "2026-12-03"
+    },
+    {
+      "id": "bangkok-btsboy",
+      "title": "Bangkok D2 and D3 surprise songs",
+      "publisher": "BTSBoy",
+      "url": "https://btsboy.com/bts-arirang-tour-surprise-songs",
+      "type": "fan-tracker",
+      "authority": "secondary",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": "bangkok-bangtannow",
+      "title": "Bangkok concert setlists",
+      "publisher": "BangtanNow",
+      "url": "https://bangtannow.com/en/bts-arirang-tour-setlist/",
+      "type": "fan-tracker",
+      "authority": "secondary",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": "bangkok-d2-djspinthat",
+      "title": "Bangkok D2 surprise songs",
+      "publisher": "DJ Spin That",
+      "url": "https://djspinthat.net/",
+      "type": "fan-tracker",
+      "authority": "secondary",
+      "accessedAt": "2026-12-06"
     }
   ],
   "shows": [
@@ -3385,7 +3412,7 @@
     {
       "id": "2026-12-05-bangkok-d2",
       "date": "2026-12-05",
-      "status": "upcoming",
+      "status": "completed",
       "leg": "asia-australia",
       "country": {
         "code": "TH",
@@ -3400,7 +3427,35 @@
         "longitude": 100.6222,
         "precision": "venue-approximate"
       },
-      "surpriseSongs": [],
+      "surpriseSongs": [
+        {
+          "title": "Pied Piper",
+          "performanceOrder": 1,
+          "sourceIds": [
+            "bangkok-btsboy",
+            "bangkok-bangtannow",
+            "bangkok-d2-djspinthat"
+          ]
+        },
+        {
+          "title": "Whalien 52",
+          "performanceOrder": 2,
+          "sourceIds": [
+            "bangkok-btsboy",
+            "bangkok-bangtannow",
+            "bangkok-d2-djspinthat"
+          ]
+        },
+        {
+          "title": "Anpanman",
+          "performanceOrder": 3,
+          "sourceIds": [
+            "bangkok-btsboy",
+            "bangkok-bangtannow",
+            "bangkok-d2-djspinthat"
+          ]
+        }
+      ],
       "specialPerformances": [],
       "scheduleSourceIds": [
         "weverse-asia-australia",
@@ -3410,7 +3465,7 @@
     {
       "id": "2026-12-06-bangkok-d3",
       "date": "2026-12-06",
-      "status": "upcoming",
+      "status": "completed",
       "leg": "asia-australia",
       "country": {
         "code": "TH",
@@ -3425,7 +3480,24 @@
         "longitude": 100.6222,
         "precision": "venue-approximate"
       },
-      "surpriseSongs": [],
+      "surpriseSongs": [
+        {
+          "title": "24/7=Heaven",
+          "performanceOrder": 1,
+          "sourceIds": [
+            "bangkok-btsboy",
+            "bangkok-bangtannow"
+          ]
+        },
+        {
+          "title": "So What",
+          "performanceOrder": 2,
+          "sourceIds": [
+            "bangkok-btsboy",
+            "bangkok-bangtannow"
+          ]
+        }
+      ],
       "specialPerformances": [],
       "scheduleSourceIds": [
         "weverse-asia-australia",
