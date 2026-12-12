@@ -9,13 +9,13 @@
     "fanMade": true
   },
   "dataset": {
-    "asOf": "2026-12-06",
-    "completedThrough": "2026-12-06",
-    "completedThroughLabel": "Bangkok D3",
+    "asOf": "2026-12-12",
+    "completedThrough": "2026-12-12",
+    "completedThroughLabel": "Kuala Lumpur D1",
     "totalShows": 88,
-    "completedShows": 68,
-    "upcomingShows": 20,
-    "confidenceNote": "Official BIGHIT MUSIC/HYBE/Weverse sources govern calendar data. Surprise songs generally use independent corroboration; Kaohsiung D2 is recorded from a direct viewer eyewitness confirmation pending independent publication. Bangkok D1 is recorded from direct confirmation by the tracker maintainer pending independent corroboration. Bangkok D2 and D3 are recorded from matching fan trackers; complete source independence has not been established."
+    "completedShows": 69,
+    "upcomingShows": 19,
+    "confidenceNote": "Official BIGHIT MUSIC/HYBE/Weverse sources govern calendar data. Surprise songs generally use independent corroboration; Kaohsiung D2 is recorded from a direct viewer eyewitness confirmation pending independent publication. Bangkok D1 is recorded from direct confirmation by the tracker maintainer pending independent corroboration. Bangkok D2 and D3 are recorded from matching fan trackers; complete source independence has not been established. Kuala Lumpur D1 is recorded from direct live broadcast viewer confirmation by the tracker maintainer, pending independent corroboration."
   },
   "rules": {
     "chronology": "Sort shows by ISO date ascending; performanceOrder breaks ties only within a show.",
@@ -484,6 +484,15 @@
       "type": "fan-tracker",
       "authority": "secondary",
       "accessedAt": "2026-12-06"
+    },
+    {
+      "id": "kuala-lumpur-d1-live-viewer",
+      "title": "Kuala Lumpur D1 surprise songs — direct live viewer confirmation",
+      "publisher": "Tracker maintainer (live broadcast viewer)",
+      "url": "",
+      "type": "eyewitness-report",
+      "authority": "primary-eyewitness",
+      "accessedAt": "2026-12-12"
     }
   ],
   "shows": [
@@ -3507,7 +3516,7 @@
     {
       "id": "2026-12-12-kuala-lumpur-d1",
       "date": "2026-12-12",
-      "status": "upcoming",
+      "status": "completed",
       "leg": "asia-australia",
       "country": {
         "code": "MY",
@@ -3522,7 +3531,22 @@
         "longitude": 101.691,
         "precision": "venue-approximate"
       },
-      "surpriseSongs": [],
+      "surpriseSongs": [
+        {
+          "title": "Look Here",
+          "performanceOrder": 1,
+          "sourceIds": [
+            "kuala-lumpur-d1-live-viewer"
+          ]
+        },
+        {
+          "title": "Attack on Bangtan",
+          "performanceOrder": 2,
+          "sourceIds": [
+            "kuala-lumpur-d1-live-viewer"
+          ]
+        }
+      ],
       "specialPerformances": [],
       "scheduleSourceIds": [
         "weverse-asia-australia",
