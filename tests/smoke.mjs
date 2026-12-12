@@ -15,10 +15,10 @@ assert.match(html, /https:\/\/www\.tiktok\.com\/@mayajoonofficial/, 'TikTok prof
 assert.match(html, /rel="noopener noreferrer"/, 'External TikTok link must not retain opener access');
 
 assert.equal(model.shows.length, 88);
-assert.equal(model.completed.length, 68);
-assert.equal(model.upcoming.length, 20);
-assert.equal(model.occurrencesBySong.size, 71);
-assert.equal(model.completed.at(-1).label, 'Bangkok D3');
+assert.equal(model.completed.length, 69);
+assert.equal(model.upcoming.length, 19);
+assert.equal(model.occurrencesBySong.size, 72);
+assert.equal(model.completed.at(-1).label, 'Kuala Lumpur D1');
 assert.equal(model.shows.at(-1).label, 'Bulacan D3');
 assert.ok(model.upcoming.every(show => show.surpriseSongs.length === 0), 'future shows must not contain songs');
 
@@ -117,3 +117,8 @@ const bangkok3 = model.shows.find(s => s.label === 'Bangkok D3');
 assert.deepEqual(bangkok2.surpriseSongs.map(s => s.title), ['Pied Piper', 'Whalien 52', 'Anpanman']);
 assert.deepEqual(bangkok3.surpriseSongs.map(s => s.title), ['24/7=Heaven', 'So What']);
 assert.equal(isFirstAppearance(model, bangkok3.id, '24/7=Heaven'), true);
+
+const kualaLumpur1 = model.shows.find(s => s.id === '2026-12-12-kuala-lumpur-d1');
+assert.deepEqual(kualaLumpur1.surpriseSongs.map(s => s.title), ['Look Here', 'Attack on Bangtan']);
+assert.equal(isFirstAppearance(model, kualaLumpur1.id, 'Look Here'), true);
+assert.equal(isFirstAppearance(model, kualaLumpur1.id, 'Attack on Bangtan'), false);
