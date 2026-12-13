@@ -9,13 +9,13 @@
     "fanMade": true
   },
   "dataset": {
-    "asOf": "2026-12-12",
-    "completedThrough": "2026-12-12",
-    "completedThroughLabel": "Kuala Lumpur D1",
+    "asOf": "2026-12-13",
+    "completedThrough": "2026-12-13",
+    "completedThroughLabel": "Kuala Lumpur D2",
     "totalShows": 88,
-    "completedShows": 69,
-    "upcomingShows": 19,
-    "confidenceNote": "Official BIGHIT MUSIC/HYBE/Weverse sources govern calendar data. Surprise songs generally use independent corroboration; Kaohsiung D2 is recorded from a direct viewer eyewitness confirmation pending independent publication. Bangkok D1 is recorded from direct confirmation by the tracker maintainer pending independent corroboration. Bangkok D2 and D3 are recorded from matching fan trackers; complete source independence has not been established. Kuala Lumpur D1 is recorded from direct live broadcast viewer confirmation by the tracker maintainer, pending independent corroboration."
+    "completedShows": 70,
+    "upcomingShows": 18,
+    "confidenceNote": "Official BIGHIT MUSIC/HYBE/Weverse sources govern calendar data. Surprise songs generally use independent corroboration; Kaohsiung D2 is recorded from a direct viewer eyewitness confirmation pending independent publication. Bangkok D1 is recorded from direct confirmation by the tracker maintainer pending independent corroboration. Bangkok D2 and D3 are recorded from matching fan trackers; complete source independence has not been established. Kuala Lumpur D1 is recorded from direct live broadcast viewer confirmation by the tracker maintainer, pending independent corroboration. Kuala Lumpur D2 matches BTSBoy, Live Nation and HYBE BOY video description; full source independence is not established."
   },
   "rules": {
     "chronology": "Sort shows by ISO date ascending; performanceOrder breaks ties only within a show.",
@@ -493,6 +493,33 @@
       "type": "eyewitness-report",
       "authority": "primary-eyewitness",
       "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "kl-d2-btsboy",
+      "publisher": "BTSBoy",
+      "url": "https://www.btsboy.com/bts-arirang-tour-surprise-songs",
+      "title": "Kuala Lumpur D2 — Path and I NEED U",
+      "type": "show-setlist",
+      "authority": "secondary",
+      "accessedAt": "2026-12-13"
+    },
+    {
+      "id": "kl-d2-livenation",
+      "publisher": "Live Nation",
+      "url": "https://www.livenation.com/artist/K8vZ917KpXV/bts-events",
+      "title": "Kuala Lumpur D2 — Path and I NEED U",
+      "type": "show-setlist",
+      "authority": "secondary",
+      "accessedAt": "2026-12-13"
+    },
+    {
+      "id": "kl-d2-hybe-boy",
+      "publisher": "HYBE BOY",
+      "url": "https://www.youtube.com/watch?v=f8oZkUAa60U",
+      "title": "Kuala Lumpur D2 — Path and I NEED U",
+      "type": "show-setlist",
+      "authority": "secondary",
+      "accessedAt": "2026-12-13"
     }
   ],
   "shows": [
@@ -3556,7 +3583,7 @@
     {
       "id": "2026-12-13-kuala-lumpur-d2",
       "date": "2026-12-13",
-      "status": "upcoming",
+      "status": "completed",
       "leg": "asia-australia",
       "country": {
         "code": "MY",
@@ -3571,7 +3598,26 @@
         "longitude": 101.691,
         "precision": "venue-approximate"
       },
-      "surpriseSongs": [],
+      "surpriseSongs": [
+        {
+          "title": "Path",
+          "performanceOrder": 1,
+          "sourceIds": [
+            "kl-d2-btsboy",
+            "kl-d2-livenation",
+            "kl-d2-hybe-boy"
+          ]
+        },
+        {
+          "title": "I NEED U",
+          "performanceOrder": 2,
+          "sourceIds": [
+            "kl-d2-btsboy",
+            "kl-d2-livenation",
+            "kl-d2-hybe-boy"
+          ]
+        }
+      ],
       "specialPerformances": [],
       "scheduleSourceIds": [
         "weverse-asia-australia",
