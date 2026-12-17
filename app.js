@@ -61,6 +61,7 @@ function songListHtml(model, show) {
 function showCardHtml(model, show) {
   return `<article class="show-card ${show.status}">
     <div class="show-card-head"><span class="date-label">${formatShort(show.date)} · D${show.dayNumber}</span><span class="status-pill">${show.status}</span></div>
+    ${model.cities.get(`${show.city}|${show.country.code}`)?.shows.some(other => other.venue !== show.venue) ? `<p class="sheet-venue">${escapeHtml(show.venue)}</p>` : ""}
     ${songListHtml(model, show)}
   </article>`;
 }
@@ -142,7 +143,7 @@ function initCitySheet(model) {
     returnFocus = trigger;
     content.innerHTML = `<p class="sheet-kicker">${escapeHtml(city.country.name)} · ${city.shows.length} show${city.shows.length === 1 ? '' : 's'}</p>
       <h2 id="sheet-title">${escapeHtml(city.city)}</h2>
-      <p class="sheet-venue">${escapeHtml(city.venue)}</p>
+      <p class="sheet-venue">${escapeHtml([...new Set(city.shows.map(show => show.venue))].join(" · "))}</p>
       <div class="show-grid">${city.shows.map(show => showCardHtml(model, show)).join('')}</div>`;
     sheet.hidden = false;
     backdrop.hidden = false;

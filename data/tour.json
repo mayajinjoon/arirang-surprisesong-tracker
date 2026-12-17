@@ -12,9 +12,9 @@
     "asOf": "2026-12-17",
     "completedThrough": "2026-12-17",
     "completedThroughLabel": "Singapore D1",
-    "totalShows": 88,
+    "totalShows": 97,
     "completedShows": 71,
-    "upcomingShows": 17,
+    "upcomingShows": 26,
     "confidenceNote": "Official BIGHIT MUSIC/HYBE/Weverse sources govern calendar data. Surprise songs generally use independent corroboration; Kaohsiung D2 is recorded from a direct viewer eyewitness confirmation pending independent publication. Bangkok D1 is recorded from direct confirmation by the tracker maintainer pending independent corroboration. Bangkok D2 and D3 are recorded from matching fan trackers; complete source independence has not been established. Kuala Lumpur D1 is recorded from direct live broadcast viewer confirmation by the tracker maintainer, pending independent corroboration. Kuala Lumpur D2 matches BTSBoy, Live Nation and HYBE BOY video description; full source independence is not established. Singapore D1 is recorded from direct live viewer confirmation by the tracker maintainer, pending independent corroboration."
   },
   "rules": {
@@ -59,6 +59,11 @@
       "id": "asia-australia",
       "label": "Asia & Australia",
       "officialLabel": true
+    },
+    {
+      "id": "japan-2027",
+      "label": "Japan — 2027",
+      "officialLabel": false
     }
   ],
   "sources": [
@@ -528,6 +533,15 @@
       "url": "",
       "type": "eyewitness-report",
       "authority": "primary-eyewitness",
+      "accessedAt": "2026-12-17"
+    },
+    {
+      "id": "weverse-japan-2027-additional",
+      "title": "BTS WORLD TOUR IN JAPAN — Hokkaido & Tokyo Additional Shows",
+      "publisher": "BTS Japan via Weverse",
+      "url": "https://weverse.io/bts/notice/41771",
+      "type": "official-announcement",
+      "authority": "primary",
       "accessedAt": "2026-12-17"
     }
   ],
@@ -4096,6 +4110,222 @@
       "scheduleSourceIds": [
         "weverse-jakarta-bulacan-additional",
         "official-tour-site"
+      ]
+    },
+    {
+      "id": "2027-03-27-sapporo-d1",
+      "date": "2027-03-27",
+      "status": "upcoming",
+      "leg": "japan-2027",
+      "country": {
+        "code": "JP",
+        "name": "Japan"
+      },
+      "city": "Sapporo",
+      "venue": "Daiwa House Premist Dome (Sapporo Dome)",
+      "dayNumber": 1,
+      "label": "Sapporo D1",
+      "coordinates": {
+        "latitude": 43.0152,
+        "longitude": 141.4098,
+        "precision": "venue-approximate"
+      },
+      "surpriseSongs": [],
+      "specialPerformances": [],
+      "scheduleSourceIds": [
+        "weverse-japan-2027-additional"
+      ]
+    },
+    {
+      "id": "2027-03-28-sapporo-d2",
+      "date": "2027-03-28",
+      "status": "upcoming",
+      "leg": "japan-2027",
+      "country": {
+        "code": "JP",
+        "name": "Japan"
+      },
+      "city": "Sapporo",
+      "venue": "Daiwa House Premist Dome (Sapporo Dome)",
+      "dayNumber": 2,
+      "label": "Sapporo D2",
+      "coordinates": {
+        "latitude": 43.0152,
+        "longitude": 141.4098,
+        "precision": "venue-approximate"
+      },
+      "surpriseSongs": [],
+      "specialPerformances": [],
+      "scheduleSourceIds": [
+        "weverse-japan-2027-additional"
+      ]
+    },
+    {
+      "id": "2027-04-08-tokyo-d3",
+      "date": "2027-04-08",
+      "status": "upcoming",
+      "leg": "japan-2027",
+      "country": {
+        "code": "JP",
+        "name": "Japan"
+      },
+      "city": "Tokyo",
+      "venue": "MUFG Stadium (Japan National Stadium)",
+      "dayNumber": 3,
+      "label": "Tokyo D3",
+      "coordinates": {
+        "latitude": 35.6783,
+        "longitude": 139.7147,
+        "precision": "venue-approximate"
+      },
+      "surpriseSongs": [],
+      "specialPerformances": [],
+      "scheduleSourceIds": [
+        "weverse-japan-2027-additional"
+      ]
+    },
+    {
+      "id": "2027-04-10-tokyo-d4",
+      "date": "2027-04-10",
+      "status": "upcoming",
+      "leg": "japan-2027",
+      "country": {
+        "code": "JP",
+        "name": "Japan"
+      },
+      "city": "Tokyo",
+      "venue": "MUFG Stadium (Japan National Stadium)",
+      "dayNumber": 4,
+      "label": "Tokyo D4",
+      "coordinates": {
+        "latitude": 35.6783,
+        "longitude": 139.7147,
+        "precision": "venue-approximate"
+      },
+      "surpriseSongs": [],
+      "specialPerformances": [],
+      "scheduleSourceIds": [
+        "weverse-japan-2027-additional"
+      ]
+    },
+    {
+      "id": "2027-04-11-tokyo-d5",
+      "date": "2027-04-11",
+      "status": "upcoming",
+      "leg": "japan-2027",
+      "country": {
+        "code": "JP",
+        "name": "Japan"
+      },
+      "city": "Tokyo",
+      "venue": "MUFG Stadium (Japan National Stadium)",
+      "dayNumber": 5,
+      "label": "Tokyo D5",
+      "coordinates": {
+        "latitude": 35.6783,
+        "longitude": 139.7147,
+        "precision": "venue-approximate"
+      },
+      "surpriseSongs": [],
+      "specialPerformances": [],
+      "scheduleSourceIds": [
+        "weverse-japan-2027-additional"
+      ]
+    },
+    {
+      "id": "2027-04-24-tokyo-d6",
+      "date": "2027-04-24",
+      "status": "upcoming",
+      "leg": "japan-2027",
+      "country": {
+        "code": "JP",
+        "name": "Japan"
+      },
+      "city": "Tokyo",
+      "venue": "MUFG Stadium (Japan National Stadium)",
+      "dayNumber": 6,
+      "label": "Tokyo D6",
+      "coordinates": {
+        "latitude": 35.6783,
+        "longitude": 139.7147,
+        "precision": "venue-approximate"
+      },
+      "surpriseSongs": [],
+      "specialPerformances": [],
+      "scheduleSourceIds": [
+        "weverse-japan-2027-additional"
+      ]
+    },
+    {
+      "id": "2027-04-25-tokyo-d7",
+      "date": "2027-04-25",
+      "status": "upcoming",
+      "leg": "japan-2027",
+      "country": {
+        "code": "JP",
+        "name": "Japan"
+      },
+      "city": "Tokyo",
+      "venue": "MUFG Stadium (Japan National Stadium)",
+      "dayNumber": 7,
+      "label": "Tokyo D7",
+      "coordinates": {
+        "latitude": 35.6783,
+        "longitude": 139.7147,
+        "precision": "venue-approximate"
+      },
+      "surpriseSongs": [],
+      "specialPerformances": [],
+      "scheduleSourceIds": [
+        "weverse-japan-2027-additional"
+      ]
+    },
+    {
+      "id": "2027-04-27-tokyo-d8",
+      "date": "2027-04-27",
+      "status": "upcoming",
+      "leg": "japan-2027",
+      "country": {
+        "code": "JP",
+        "name": "Japan"
+      },
+      "city": "Tokyo",
+      "venue": "MUFG Stadium (Japan National Stadium)",
+      "dayNumber": 8,
+      "label": "Tokyo D8",
+      "coordinates": {
+        "latitude": 35.6783,
+        "longitude": 139.7147,
+        "precision": "venue-approximate"
+      },
+      "surpriseSongs": [],
+      "specialPerformances": [],
+      "scheduleSourceIds": [
+        "weverse-japan-2027-additional"
+      ]
+    },
+    {
+      "id": "2027-04-28-tokyo-d9",
+      "date": "2027-04-28",
+      "status": "upcoming",
+      "leg": "japan-2027",
+      "country": {
+        "code": "JP",
+        "name": "Japan"
+      },
+      "city": "Tokyo",
+      "venue": "MUFG Stadium (Japan National Stadium)",
+      "dayNumber": 9,
+      "label": "Tokyo D9",
+      "coordinates": {
+        "latitude": 35.6783,
+        "longitude": 139.7147,
+        "precision": "venue-approximate"
+      },
+      "surpriseSongs": [],
+      "specialPerformances": [],
+      "scheduleSourceIds": [
+        "weverse-japan-2027-additional"
       ]
     }
   ]

@@ -14,12 +14,12 @@ const model = buildTourModel(data);
 assert.match(html, /https:\/\/www\.tiktok\.com\/@mayajoonofficial/, 'TikTok profile link must be present on the opening page');
 assert.match(html, /rel="noopener noreferrer"/, 'External TikTok link must not retain opener access');
 
-assert.equal(model.shows.length, 88);
+assert.equal(model.shows.length, 97);
 assert.equal(model.completed.length, 71);
-assert.equal(model.upcoming.length, 17);
+assert.equal(model.upcoming.length, 26);
 assert.equal(model.occurrencesBySong.size, 74);
 assert.equal(model.completed.at(-1).label, 'Singapore D1');
-assert.equal(model.shows.at(-1).label, 'Bulacan D3');
+assert.equal(model.shows.at(-1).label, 'Tokyo D9');
 assert.ok(model.upcoming.every(show => show.surpriseSongs.length === 0), 'future shows must not contain songs');
 
 const bogota1 = model.shows.find(show => show.id === '2026-10-02-bogota-d1');
@@ -132,3 +132,8 @@ const singapore1 = model.shows.find(s => s.id === '2026-12-17-singapore-d1');
 assert.deepEqual(singapore1.surpriseSongs.map(s => s.title), ['Let Me Know', "I'm Fine"]);
 assert.equal(isFirstAppearance(model, singapore1.id, 'Let Me Know'), true);
 assert.equal(isFirstAppearance(model, singapore1.id, "I'm Fine"), false);
+
+const japan2027 = model.shows.filter(show => show.leg === 'japan-2027');
+assert.deepEqual(japan2027.map(show => [show.date, show.label]), [["2027-03-27","Sapporo D1"],["2027-03-28","Sapporo D2"],["2027-04-08","Tokyo D3"],["2027-04-10","Tokyo D4"],["2027-04-11","Tokyo D5"],["2027-04-24","Tokyo D6"],["2027-04-25","Tokyo D7"],["2027-04-27","Tokyo D8"],["2027-04-28","Tokyo D9"]]);
+assert.ok(japan2027.every(show => show.status === 'upcoming' && show.surpriseSongs.length === 0 && show.scheduleSourceIds.includes('weverse-japan-2027-additional')));
+assert.equal(model.cities.get('Tokyo|JP').shows.length, 9);
