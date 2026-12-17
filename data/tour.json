@@ -9,13 +9,13 @@
     "fanMade": true
   },
   "dataset": {
-    "asOf": "2026-12-13",
-    "completedThrough": "2026-12-13",
-    "completedThroughLabel": "Kuala Lumpur D2",
+    "asOf": "2026-12-17",
+    "completedThrough": "2026-12-17",
+    "completedThroughLabel": "Singapore D1",
     "totalShows": 88,
-    "completedShows": 70,
-    "upcomingShows": 18,
-    "confidenceNote": "Official BIGHIT MUSIC/HYBE/Weverse sources govern calendar data. Surprise songs generally use independent corroboration; Kaohsiung D2 is recorded from a direct viewer eyewitness confirmation pending independent publication. Bangkok D1 is recorded from direct confirmation by the tracker maintainer pending independent corroboration. Bangkok D2 and D3 are recorded from matching fan trackers; complete source independence has not been established. Kuala Lumpur D1 is recorded from direct live broadcast viewer confirmation by the tracker maintainer, pending independent corroboration. Kuala Lumpur D2 matches BTSBoy, Live Nation and HYBE BOY video description; full source independence is not established."
+    "completedShows": 71,
+    "upcomingShows": 17,
+    "confidenceNote": "Official BIGHIT MUSIC/HYBE/Weverse sources govern calendar data. Surprise songs generally use independent corroboration; Kaohsiung D2 is recorded from a direct viewer eyewitness confirmation pending independent publication. Bangkok D1 is recorded from direct confirmation by the tracker maintainer pending independent corroboration. Bangkok D2 and D3 are recorded from matching fan trackers; complete source independence has not been established. Kuala Lumpur D1 is recorded from direct live broadcast viewer confirmation by the tracker maintainer, pending independent corroboration. Kuala Lumpur D2 matches BTSBoy, Live Nation and HYBE BOY video description; full source independence is not established. Singapore D1 is recorded from direct live viewer confirmation by the tracker maintainer, pending independent corroboration."
   },
   "rules": {
     "chronology": "Sort shows by ISO date ascending; performanceOrder breaks ties only within a show.",
@@ -520,6 +520,15 @@
       "type": "show-setlist",
       "authority": "secondary",
       "accessedAt": "2026-12-13"
+    },
+    {
+      "id": "singapore-d1-live-viewer",
+      "title": "Singapore D1 surprise songs — direct live viewer confirmation",
+      "publisher": "Tracker maintainer (live broadcast viewer)",
+      "url": "",
+      "type": "eyewitness-report",
+      "authority": "primary-eyewitness",
+      "accessedAt": "2026-12-17"
     }
   ],
   "shows": [
@@ -3627,7 +3636,7 @@
     {
       "id": "2026-12-17-singapore-d1",
       "date": "2026-12-17",
-      "status": "upcoming",
+      "status": "completed",
       "leg": "asia-australia",
       "country": {
         "code": "SG",
@@ -3642,7 +3651,22 @@
         "longitude": 103.8744,
         "precision": "venue-approximate"
       },
-      "surpriseSongs": [],
+      "surpriseSongs": [
+        {
+          "title": "Let Me Know",
+          "performanceOrder": 1,
+          "sourceIds": [
+            "singapore-d1-live-viewer"
+          ]
+        },
+        {
+          "title": "I'm Fine",
+          "performanceOrder": 2,
+          "sourceIds": [
+            "singapore-d1-live-viewer"
+          ]
+        }
+      ],
       "specialPerformances": [],
       "scheduleSourceIds": [
         "weverse-asia-australia",
