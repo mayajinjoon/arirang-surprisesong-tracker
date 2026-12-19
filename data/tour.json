@@ -9,13 +9,13 @@
     "fanMade": true
   },
   "dataset": {
-    "asOf": "2026-12-17",
-    "completedThrough": "2026-12-17",
-    "completedThroughLabel": "Singapore D1",
+    "asOf": "2026-12-19",
+    "completedThrough": "2026-12-19",
+    "completedThroughLabel": "Singapore D2",
     "totalShows": 97,
-    "completedShows": 71,
-    "upcomingShows": 26,
-    "confidenceNote": "Official BIGHIT MUSIC/HYBE/Weverse sources govern calendar data. Surprise songs generally use independent corroboration; Kaohsiung D2 is recorded from a direct viewer eyewitness confirmation pending independent publication. Bangkok D1 is recorded from direct confirmation by the tracker maintainer pending independent corroboration. Bangkok D2 and D3 are recorded from matching fan trackers; complete source independence has not been established. Kuala Lumpur D1 is recorded from direct live broadcast viewer confirmation by the tracker maintainer, pending independent corroboration. Kuala Lumpur D2 matches BTSBoy, Live Nation and HYBE BOY video description; full source independence is not established. Singapore D1 is recorded from direct live viewer confirmation by the tracker maintainer, pending independent corroboration."
+    "completedShows": 72,
+    "upcomingShows": 25,
+    "confidenceNote": "Official BIGHIT MUSIC/HYBE/Weverse sources govern calendar data. Surprise songs generally use independent corroboration; Kaohsiung D2 is recorded from a direct viewer eyewitness confirmation pending independent publication. Bangkok D1 is recorded from direct confirmation by the tracker maintainer pending independent corroboration. Bangkok D2 and D3 are recorded from matching fan trackers; complete source independence has not been established. Kuala Lumpur D1 is recorded from direct live broadcast viewer confirmation by the tracker maintainer, pending independent corroboration. Kuala Lumpur D2 matches BTSBoy, Live Nation and HYBE BOY video description; full source independence is not established. Singapore D1 is recorded from direct live viewer confirmation by the tracker maintainer, pending independent corroboration. Singapore D2 is corroborated by The Straits Times and independent concert attendee reports on r/bangtan."
   },
   "rules": {
     "chronology": "Sort shows by ISO date ascending; performanceOrder breaks ties only within a show.",
@@ -543,6 +543,24 @@
       "type": "official-announcement",
       "authority": "primary",
       "accessedAt": "2026-12-17"
+    },
+    {
+      "id": "singapore-d2-straitstimes",
+      "publisher": "The Straits Times",
+      "url": "https://www.straitstimes.com/videos/6409932641112",
+      "title": "BTS play Coffee and Blood Sweat & Tears as surprise songs on day 2 of Singapore concert",
+      "type": "show-setlist",
+      "authority": "secondary",
+      "accessedAt": "2026-12-19"
+    },
+    {
+      "id": "singapore-d2-reddit",
+      "publisher": "r/bangtan concert attendees",
+      "url": "https://www.reddit.com/r/bangtan/comments/1yo8rw5/bts_arirang_tour_in_singapore_day_2_261219/",
+      "title": "Singapore D2 concert attendee reports",
+      "type": "eyewitness-report",
+      "authority": "primary-eyewitness",
+      "accessedAt": "2026-12-19"
     }
   ],
   "shows": [
@@ -3690,7 +3708,7 @@
     {
       "id": "2026-12-19-singapore-d2",
       "date": "2026-12-19",
-      "status": "upcoming",
+      "status": "completed",
       "leg": "asia-australia",
       "country": {
         "code": "SG",
@@ -3705,7 +3723,24 @@
         "longitude": 103.8744,
         "precision": "venue-approximate"
       },
-      "surpriseSongs": [],
+      "surpriseSongs": [
+        {
+          "title": "Coffee",
+          "performanceOrder": 1,
+          "sourceIds": [
+            "singapore-d2-straitstimes",
+            "singapore-d2-reddit"
+          ]
+        },
+        {
+          "title": "Blood Sweat & Tears",
+          "performanceOrder": 2,
+          "sourceIds": [
+            "singapore-d2-straitstimes",
+            "singapore-d2-reddit"
+          ]
+        }
+      ],
       "specialPerformances": [],
       "scheduleSourceIds": [
         "weverse-asia-australia",
