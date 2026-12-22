@@ -9,13 +9,13 @@
     "fanMade": true
   },
   "dataset": {
-    "asOf": "2026-12-20",
-    "completedThrough": "2026-12-20",
-    "completedThroughLabel": "Singapore D3",
+    "asOf": "2026-12-22",
+    "completedThrough": "2026-12-22",
+    "completedThroughLabel": "Singapore D4",
     "totalShows": 97,
-    "completedShows": 73,
-    "upcomingShows": 24,
-    "confidenceNote": "Official BIGHIT MUSIC/HYBE/Weverse sources govern calendar data. Surprise songs generally use independent corroboration; Kaohsiung D2 is recorded from a direct viewer eyewitness confirmation pending independent publication. Bangkok D1 is recorded from direct confirmation by the tracker maintainer pending independent corroboration. Bangkok D2 and D3 are recorded from matching fan trackers; complete source independence has not been established. Kuala Lumpur D1 is recorded from direct live broadcast viewer confirmation by the tracker maintainer, pending independent corroboration. Kuala Lumpur D2 matches BTSBoy, Live Nation and HYBE BOY video description; full source independence is not established. Singapore D1 is recorded from direct live viewer confirmation by the tracker maintainer, pending independent corroboration. Singapore D2 is corroborated by The Straits Times and independent concert attendee reports on r/bangtan. Singapore D3 recorded from concert attendee reports on r/bangtan with maintainer approval; independent external corroboration pending."
+    "completedShows": 74,
+    "upcomingShows": 23,
+    "confidenceNote": "Official BIGHIT MUSIC/HYBE/Weverse sources govern calendar data. Surprise songs generally use independent corroboration; Kaohsiung D2 is recorded from a direct viewer eyewitness confirmation pending independent publication. Bangkok D1 is recorded from direct confirmation by the tracker maintainer pending independent corroboration. Bangkok D2 and D3 are recorded from matching fan trackers; complete source independence has not been established. Kuala Lumpur D1 is recorded from direct live broadcast viewer confirmation by the tracker maintainer, pending independent corroboration. Kuala Lumpur D2 matches BTSBoy, Live Nation and HYBE BOY video description; full source independence is not established. Singapore D1 is recorded from direct live viewer confirmation by the tracker maintainer, pending independent corroboration. Singapore D2 is corroborated by The Straits Times and independent concert attendee reports on r/bangtan. Singapore D3 recorded from concert attendee reports on r/bangtan with maintainer approval; independent external corroboration pending. Singapore D4 corroborated by Forbes, CNA and independent r/bangtan attendee reports."
   },
   "rules": {
     "chronology": "Sort shows by ISO date ascending; performanceOrder breaks ties only within a show.",
@@ -570,6 +570,33 @@
       "type": "eyewitness-report",
       "authority": "primary-eyewitness",
       "accessedAt": "2026-12-20"
+    },
+    {
+      "id": "singapore-d4-forbes",
+      "publisher": "Forbes",
+      "url": "https://www.forbes.com/sites/laurasirikul/2026/06/24/all-of-the-dj-spin-that-surprise-songs-from-btss-arirang-world-tour/",
+      "title": "All Of The DJ Spin That Surprise Songs From BTS’s ARIRANG World Tour",
+      "type": "show-setlist",
+      "authority": "secondary",
+      "accessedAt": "2026-12-22"
+    },
+    {
+      "id": "singapore-d4-cna",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/shorts/bts-surprise-my-universe-and-spring-day-day-4-in-singapore-6732431",
+      "title": "BTS surprise with My Universe and Spring Day on Day 4 in Singapore",
+      "type": "show-setlist",
+      "authority": "secondary",
+      "accessedAt": "2026-12-22"
+    },
+    {
+      "id": "singapore-d4-reddit",
+      "publisher": "r/bangtan concert attendees",
+      "url": "https://www.reddit.com/r/bangtan/comments/1yqkktz/bts_arirang_tour_in_singapore_day_4_261222/",
+      "title": "Singapore D4 concert attendee reports",
+      "type": "eyewitness-report",
+      "authority": "primary-eyewitness",
+      "accessedAt": "2026-12-22"
     }
   ],
   "shows": [
@@ -3806,7 +3833,7 @@
     {
       "id": "2026-12-22-singapore-d4",
       "date": "2026-12-22",
-      "status": "upcoming",
+      "status": "completed",
       "leg": "asia-australia",
       "country": {
         "code": "SG",
@@ -3821,7 +3848,26 @@
         "longitude": 103.8744,
         "precision": "venue-approximate"
       },
-      "surpriseSongs": [],
+      "surpriseSongs": [
+        {
+          "title": "My Universe",
+          "performanceOrder": 1,
+          "sourceIds": [
+            "singapore-d4-forbes",
+            "singapore-d4-cna",
+            "singapore-d4-reddit"
+          ]
+        },
+        {
+          "title": "Spring Day",
+          "performanceOrder": 2,
+          "sourceIds": [
+            "singapore-d4-forbes",
+            "singapore-d4-cna",
+            "singapore-d4-reddit"
+          ]
+        }
+      ],
       "specialPerformances": [],
       "scheduleSourceIds": [
         "weverse-asia-australia",
